@@ -314,7 +314,14 @@ lemma triangle_entry {u : Family} (unit : ∀ i, blochDot (u i) (u i) = 1)
   · right; rw [mul_assoc 2, h] at id; linarith
   · left; rw [mul_assoc 2, h] at id; linarith
 
-theorem of_polar (pol : Polar) : wishpool_target_prop := by
+theorem of_polar (pol : Polar) : (∀ u : Fin 6 → Fin 3 → ℝ,
+         (∀ i, blochDot (u i) (u i) = 1) →
+         (∀ ε : Fin 6 → Bool,
+           blochDot (blochSignedSum ε u) (blochSignedSum ε u) ≤ 10) →
+         ∃ (O : Matrix (Fin 3) (Fin 3) ℝ)
+           (π : Equiv.Perm (Fin 6)) (ε : Fin 6 → Bool),
+           O.transpose * O = 1 ∧
+           ∀ i, u i = (blochSign (ε i) / Real.sqrt 2) • O.mulVec (blochReference (π i))) := by
   intro u unit bound
   have valid := signed unit
   have le (e : I → Bool) : (∑ i, ∑ j, if i = j then 0 else
@@ -509,7 +516,14 @@ lemma stable (C : Matrix I I ℝ) (i j : I) (d : ℝ)
   exact ⟨t,ht,fun z hz => h z (Fintype.mem_piFinset.mpr fun k =>
     mem_Icc.mpr (abs_le.mp (hz k)))⟩
 
-theorem of_facets (fac : BoundedCriterion) : wishpool_target_prop := by
+theorem of_facets (fac : BoundedCriterion) : (∀ u : Fin 6 → Fin 3 → ℝ,
+         (∀ i, blochDot (u i) (u i) = 1) →
+         (∀ ε : Fin 6 → Bool,
+           blochDot (blochSignedSum ε u) (blochSignedSum ε u) ≤ 10) →
+         ∃ (O : Matrix (Fin 3) (Fin 3) ℝ)
+           (π : Equiv.Perm (Fin 6)) (ε : Fin 6 → Bool),
+           O.transpose * O = 1 ∧
+           ∀ i, u i = (blochSign (ε i) / Real.sqrt 2) • O.mulVec (blochReference (π i))) := by
   intro u unit bound
   have lb : 12 ≤ E u := by
     rw [← sub_nonneg, frame_gap unit]
@@ -704,7 +718,14 @@ theorem cut_of_bounded (cov : Cover) (C : Matrix I I ℝ) (hd : ∀ i, C i i = 1
 
 end ElliptopeSix
 
-theorem rigidity_of_cover (cov : SixAxes.Cover) : wishpool_target_prop := by
+theorem rigidity_of_cover (cov : SixAxes.Cover) : (∀ u : Fin 6 → Fin 3 → ℝ,
+         (∀ i, blochDot (u i) (u i) = 1) →
+         (∀ ε : Fin 6 → Bool,
+           blochDot (blochSignedSum ε u) (blochSignedSum ε u) ≤ 10) →
+         ∃ (O : Matrix (Fin 3) (Fin 3) ℝ)
+           (π : Equiv.Perm (Fin 6)) (ε : Fin 6 → Bool),
+           O.transpose * O = 1 ∧
+           ∀ i, u i = (blochSign (ε i) / Real.sqrt 2) • O.mulVec (blochReference (π i))) := by
   apply Rigidity.of_facets
   intro C hs hd tests
   apply ElliptopeSix.cut_of_bounded cov C hd hs
