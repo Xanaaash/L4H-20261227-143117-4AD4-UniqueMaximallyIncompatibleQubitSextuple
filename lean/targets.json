@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-143117-4AD4-UniqueMaximallyIncompatibleQubitSextuple",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "82528262d6999bc23cf538bfb207f11f149615320c8924b502b0fa5af954d61c",
+      "source": {
+        "revision": "8e15684520850d520b5cc4434b669df90dbbfdf9",
+        "path": "README.md",
+        "sha256": "1a9ca6bac1be64a040d9e82a763234d5b9d530681b99727985a16da371a8398d",
+        "authors": [
+          "Ion Nechita",
+          "Monique Laurent"
+        ],
+        "locator": "Section 5, Remark 5.6, page 18",
+        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one."
+      },
+      "reading": {
+        "en": {
+          "statement": "Must every such sextuple be the six tetrahedron edge axes, up to an orthogonal transformation, a permutation and independent signs?",
+          "title": "Uniqueness of the maximally incompatible sextuple of qubit measurement axes",
+          "value": "The question asks for a full classification of the optimizers, beyond the exact value of the optimum and one known optimizer."
+        },
+        "zh": {
+          "statement": "每个这样的六元组是否都等于正四面体的六条边轴，允许一个共同的正交变换、任意重排和独立换号？",
+          "title": "最不相容的六组量子比特测量轴的唯一性",
+          "value": "确定已知最优值的所有几何实现，并检验正四面体边方向是否给出唯一的构形。"
+        }
+      }
+    }
+  }
 }
