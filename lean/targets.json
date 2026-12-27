@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "82528262d6999bc23cf538bfb207f11f149615320c8924b502b0fa5af954d61c",
-      "source": {
-        "revision": "8e15684520850d520b5cc4434b669df90dbbfdf9",
-        "path": "README.md",
-        "sha256": "1a9ca6bac1be64a040d9e82a763234d5b9d530681b99727985a16da371a8398d",
-        "authors": [
-          "Ion Nechita",
-          "Monique Laurent"
-        ],
-        "locator": "Section 5, Remark 5.6, page 18",
-        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one."
-      },
       "reading": {
         "en": {
           "statement": "Must every such sextuple be the six tetrahedron edge axes, up to an orthogonal transformation, a permutation and independent signs?",
@@ -36,7 +23,44 @@
           "title": "最不相容的六组量子比特测量轴的唯一性",
           "value": "确定已知最优值的所有几何实现，并检验正四面体边方向是否给出唯一的构形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The reference directions give a nonempty example, including sign choices attaining the bound with equality. Common positive scaling is removed by the unit normalization.",
+        "correspondence": {
+          "conclusion": "Must every such sextuple be the six tetrahedron edge axes, up to an orthogonal transformation, a permutation and independent signs?",
+          "correspondence": "The question asks for a full classification of the optimizers, beyond the exact value of the optimum and one known optimizer.",
+          "definitions": "Take six unit vectors in $\\mathbb R^3$. For every independent choice of signs, the squared norm of their signed sum is at most $10$. The six reference axes are the lines through $(1,\\pm1,0)$, $(1,0,\\pm1)$ and $(0,1,\\pm1)$.",
+          "hypotheses": "Take six unit vectors in $\\mathbb R^3$. For every independent choice of signs, the squared norm of their signed sum is at most $10$. The six reference axes are the lines through $(1,\\pm1,0)$, $(1,0,\\pm1)$ and $(0,1,\\pm1)$.",
+          "reviewer": "site-review-2BwpAKPjiWskXBWf2bsEVd4CJzAOF3--LdWmshKrRzA",
+          "scope": "Section 5, Remark 5.6, page 18",
+          "source_statement": "Must every such sextuple be the six tetrahedron edge axes, up to an orthogonal transformation, a permutation and independent signs?"
+        },
+        "dependencies": "Use the equality conditions of Theorem 5.3 and the reference tetrahedron of Proposition 5.4. At the level of unoriented lines orthogonal transformations and proper rotations have the same orbits.",
+        "domains": "Take six unit vectors in $\\mathbb R^3$. For every independent choice of signs, the squared norm of their signed sum is at most $10$. The six reference axes are the lines through $(1,\\pm1,0)$, $(1,0,\\pm1)$ and $(0,1,\\pm1)$.",
+        "evidence": {
+          "audit_sha256": "26ce58a0a34a7afe268247ae2028bb45ff63b967200d7eb551831647785ad318",
+          "owner_pull_request": 1,
+          "proposal_sha256": "741fb9274f6dfbc7b70dffcfb49880c7d786f78f19a55830a177d2975ee0a751"
+        },
+        "nonvacuity": "The reference directions give a nonempty example, including sign choices attaining the bound with equality. Common positive scaling is removed by the unit normalization.",
+        "preparer": "site-publication-8e15684520850d520b5cc4434b669df90dbbfdf9",
+        "reviewer": "site-review-2BwpAKPjiWskXBWf2bsEVd4CJzAOF3--LdWmshKrRzA",
+        "source_sha256": "1a9ca6bac1be64a040d9e82a763234d5b9d530681b99727985a16da371a8398d",
+        "target_digest": "82528262d6999bc23cf538bfb207f11f149615320c8924b502b0fa5af954d61c"
+      },
+      "source": {
+        "authors": [
+          "Ion Nechita",
+          "Monique Laurent"
+        ],
+        "locator": "Section 5, Remark 5.6, page 18",
+        "path": "README.md",
+        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one.",
+        "revision": "8e15684520850d520b5cc4434b669df90dbbfdf9",
+        "sha256": "1a9ca6bac1be64a040d9e82a763234d5b9d530681b99727985a16da371a8398d"
+      },
+      "state": "ready",
+      "target_digest": "82528262d6999bc23cf538bfb207f11f149615320c8924b502b0fa5af954d61c"
     }
   }
 }
