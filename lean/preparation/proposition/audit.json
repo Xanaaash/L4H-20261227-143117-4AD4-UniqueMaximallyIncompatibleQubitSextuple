@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Unit length excludes the zero and arbitrary-scale configurations. A common scaling of the fixed x-star is therefore not a counterexample. Both rotations and reflections, all index permutations and all independent sign changes are allowed.",
+      "clause": "claim-1",
+      "conclusion": "One fixed reference orbit must cover that entire domain. No common-scale loophole or assumption that the unknown tuple is already tetrahedral is introduced.",
+      "definitions": "blochReference is the six raw tetrahedral edge directions. Dividing its orthogonal images by sqrt(2) makes each reference direction unit. The matrix condition O.transpose*O=1 is the full real orthogonal group, allowing reflections.",
+      "dependencies": "Complete normalized equality domain: finite-dimensional real inner products, finite sign maxima and finite convex combinations are interpreted as defined in the source. The domain equivalence uses Theorem5.3, the explicit unit reference comes from Proposition5.4, and orthogonal matrices preserve all required inner products.",
+      "hypotheses": "All six unit constraints and all64 signed-sum bounds precede the existential classification. A tight-frame assumption is not added; that property follows from the earlier equality theorem.",
+      "nonvacuity": "The tetrahedral unit tuple satisfies the premises by Proposition5.4. The repeated orthonormal-axis tuple fails the all-plus squared-norm bound twelve>ten, so the premises do not collapse to merely being a tight frame.",
+      "quantifiers": "The domain is every six-unit-vector tuple with all signed-sum squares at most ten, which is the source equality-axis domain after dividing by the common positive length.",
+      "scope_and_credit": "Remark5.6 on PDF page18 asks for the intended optimizer-axis classification. Its literal homogeneous x wording has a scale ambiguity; the submitted publication explicitly asks about unit axes. A unit classification is equivalent to the x classification with a common positive scale, and to the fixed normalized optimizer classification.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Unit length excludes the zero and arbitrary-scale configurations. A common scaling of the fixed x-star is therefore not a counterexample. Both rotations and reflections, all index permutations and all independent sign changes are allowed.",
+      "clause": "claim-2",
+      "conclusion": "Each unit vector equals its signed orthogonal reference image divided by sqrt(2). Reflections are allowed and the reference is fixed independently of the input tuple.",
+      "definitions": "blochReference is the six raw tetrahedral edge directions. Dividing its orthogonal images by sqrt(2) makes each reference direction unit. The matrix condition O.transpose*O=1 is the full real orthogonal group, allowing reflections.",
+      "dependencies": "Full orthogonal signed-permutation orbit: finite-dimensional real inner products, finite sign maxima and finite convex combinations are interpreted as defined in the source. The domain equivalence uses Theorem5.3, the explicit unit reference comes from Proposition5.4, and orthogonal matrices preserve all required inner products.",
+      "hypotheses": "All six unit constraints and all64 signed-sum bounds precede the existential classification. A tight-frame assumption is not added; that property follows from the earlier equality theorem.",
+      "nonvacuity": "The tetrahedral unit tuple satisfies the premises by Proposition5.4. The repeated orthonormal-axis tuple fails the all-plus squared-norm bound twelve>ten, so the premises do not collapse to merely being a tight frame.",
+      "quantifiers": "A single orthogonal matrix acts on all six vectors, while one arbitrary permutation and six independent signs account for the other allowed symmetries.",
+      "scope_and_credit": "Remark5.6 on PDF page18 asks for the intended optimizer-axis classification. Its literal homogeneous x wording has a scale ambiguity; the submitted publication explicitly asks about unit axes. A unit classification is equivalent to the x classification with a common positive scale, and to the fixed normalized optimizer classification.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "741fb9274f6dfbc7b70dffcfb49880c7d786f78f19a55830a177d2975ee0a751",
+  "repository": "lean4human/L4H-20261227-143117-4AD4-UniqueMaximallyIncompatibleQubitSextuple",
+  "reviewer_operation": "site-review-2BwpAKPjiWskXBWf2bsEVd4CJzAOF3--LdWmshKrRzA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The submitted proposition fixes the scale by using unit directions and retains the complete sign bound and the full finite symmetry group. For any homogeneous equality tuple x_i=ell*u_i, this statement gives the original raw reference tuple up to the common scale ell*sqrt(10). At the feasible optimum M=1 that scale is one. Thus the meaningful source axis question is preserved while the trivial unnormalized scaling ambiguity is excluded explicitly.",
+  "source_digest": "1a9ca6bac1be64a040d9e82a763234d5b9d530681b99727985a16da371a8398d",
+  "target_id": "proposition"
+}
